@@ -305,76 +305,7 @@ button:hover {
     }
 }
 
-/* QQ Group Invitation Card */
-.qq-group-card {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    background: rgba(212, 168, 75, 0.1);
-    border: 1px solid rgba(212, 168, 75, 0.3);
-    border-radius: 12px;
-    padding: 1rem 1.25rem;
-    margin-bottom: 1.5rem;
-}
 
-.qq-group-icon {
-    font-size: 2rem;
-    flex-shrink: 0;
-}
-
-.qq-group-info {
-    flex: 1;
-}
-
-.qq-group-title {
-    font-weight: 600;
-    font-size: 1rem;
-    color: var(--text-primary);
-    margin-bottom: 0.25rem;
-}
-
-.qq-group-desc {
-    font-size: 0.85rem;
-    color: var(--text-secondary);
-}
-
-.qq-group-btn {
-    background: var(--accent);
-    color: white;
-    padding: 0.5rem 1rem;
-    border-radius: 6px;
-    font-weight: 600;
-    font-size: 0.9rem;
-    text-decoration: none;
-    cursor: pointer;
-    transition: all 0.2s;
-    white-space: nowrap;
-}
-
-.qq-group-btn:hover {
-    background: var(--accent-hover);
-    transform: scale(1.02);
-}
-
-.qq-group-action {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.25rem;
-}
-
-.qq-group-hint {
-    font-size: 0.7rem;
-    color: var(--text-secondary);
-    opacity: 0.7;
-}
-
-@media (max-width: 600px) {
-    .qq-group-card {
-        flex-direction: column;
-        text-align: center;
-    }
-}
 
 /* Map Card Specifics */
 .map-card {
@@ -1530,176 +1461,7 @@ button:hover {
     }
 }
 
-/* ============ Donate Card Section (Bottom Center - Mobile Only) ============ */
-.donate-section {
-    margin-top: 3rem;
-    margin-bottom: 2rem;
-    display: none;
-    /* Hidden on PC by default */
-    justify-content: center;
-}
 
-.donate-card {
-    background: rgba(15, 23, 42, 0.6);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border-radius: 16px;
-    padding: 2rem;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
-    text-align: center;
-    max-width: 400px;
-    width: 100%;
-}
-
-.donate-title {
-    font-size: 1.5rem;
-    color: var(--text-primary);
-    margin: 0 0 1.5rem 0;
-    font-weight: 600;
-    letter-spacing: 0.5px;
-}
-
-.donate-qr-large {
-    width: 100%;
-    max-width: 320px;
-    border-radius: 12px;
-    margin-bottom: 1rem;
-}
-
-.donate-text {
-    font-size: 1rem;
-    color: var(--text-secondary);
-    line-height: 1.6;
-    margin: 0;
-}
-
-/* ============ Donate Floating Sidebar (PC Only) ============ */
-.donate-sidebar {
-    position: fixed;
-    left: 20px;
-    top: 80px;
-    width: 360px;
-    background: rgba(15, 23, 42, 0.65);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border-radius: 16px;
-    padding: 1.5rem;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
-    z-index: 100;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.donate-sidebar h3 {
-    font-size: 1.3rem;
-    margin-bottom: 0;
-    color: var(--text-primary);
-    font-weight: 600;
-}
-
-.donate-content {
-    text-align: center;
-}
-
-.donate-qr {
-    width: 100%;
-    max-width: 320px;
-    border-radius: 8px;
-    margin-bottom: 0.75rem;
-}
-
-.donate-desc {
-    font-size: 0.85rem;
-    color: var(--text-secondary);
-    line-height: 1.5;
-    margin: 0;
-}
-
-.sidebar-hint {
-    font-size: 0.7rem;
-    color: var(--text-secondary);
-    font-weight: 400;
-    opacity: 0.7;
-}
-
-/* Collapsed State for Donate Sidebar */
-.donate-sidebar.collapsed {
-    width: 50px;
-    height: 50px;
-    padding: 0;
-    border-radius: 50%;
-    overflow: hidden;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: rgba(16, 185, 129, 0.8);
-    box-shadow: 0 4px 20px rgba(16, 185, 129, 0.4);
-}
-
-.donate-sidebar.collapsed:hover {
-    transform: scale(1.1);
-    box-shadow: 0 6px 24px rgba(16, 185, 129, 0.5);
-}
-
-.donate-sidebar.collapsed .sidebar-header,
-.donate-sidebar.collapsed .sidebar-content {
-    display: none;
-}
-
-.donate-sidebar.collapsed::after {
-    content: '';
-    width: 22px;
-    height: 22px;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E");
-    background-size: contain;
-    background-repeat: no-repeat;
-}
-
-.donate-sidebar.dragging {
-    opacity: 0.9;
-    cursor: grabbing;
-    transition: none !important;
-}
-
-/* ============ Responsive: Show/Hide based on screen size ============ */
-/* Medium screens: collapse sidebar by default */
-@media (max-width: 1200px) {
-    .donate-sidebar:not(.collapsed) {
-        display: none;
-    }
-
-    .donate-sidebar.collapsed {
-        display: flex;
-    }
-}
-
-/* Mobile: Hide floating sidebar, show bottom card */
-@media (max-width: 768px) {
-
-    .donate-sidebar,
-    .donate-sidebar.collapsed {
-        display: none !important;
-    }
-
-    .donate-section {
-        display: flex;
-    }
-
-    .donate-card {
-        padding: 1.5rem;
-        margin: 0 1rem;
-    }
-
-    .donate-qr-large {
-        max-width: 280px;
-    }
-
-    .donate-title {
-        font-size: 1.25rem;
-    }
-}
 
 /* ============ Equipment Scheme Display Styles ============ */
 
@@ -1896,4 +1658,252 @@ button:hover {
 .plugin-icon:hover {
     border-color: var(--accent);
     box-shadow: 0 0 6px rgba(212, 168, 75, 0.4);
+}
+
+/* Profile Styles */
+.profile-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.profile-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.profile-header {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.profile-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid var(--accent);
+    object-fit: cover;
+}
+
+.profile-info h2 {
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+}
+
+.profile-info p {
+    color: var(--text-secondary);
+    margin: 0.25rem 0;
+}
+
+.profile-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.profile-stats .stat-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+}
+
+.profile-stats .label {
+    color: var(--text-secondary);
+}
+
+.profile-stats .value {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+/* Currency History Styles */
+.history-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background: var(--card-bg);
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.history-item:hover {
+    background: rgba(212, 168, 75, 0.1);
+}
+
+.history-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.history-type {
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.history-time {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.history-amount {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.history-amount.income {
+    color: var(--success);
+}
+
+.history-amount.expense {
+    color: var(--danger);
+}
+
+/* Achievements Styles */
+.achievements-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.achievement-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    transition: all 0.3s;
+    opacity: 0.6;
+}
+
+.achievement-card.completed {
+    opacity: 1;
+    border: 2px solid var(--accent);
+}
+
+.achievement-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.achievement-icon {
+    font-size: 3rem;
+    flex-shrink: 0;
+}
+
+.achievement-info {
+    flex: 1;
+}
+
+.achievement-info h3 {
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.achievement-info p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.achievement-progress {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--gold-gradient);
+    transition: width 0.3s;
+}
+
+.achievement-progress span {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+/* Friends Styles */
+.friends-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.friends-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.friend-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    transition: all 0.3s;
+}
+
+.friend-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--accent);
+}
+
+.friend-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.friend-info {
+    flex: 1;
+}
+
+.friend-info h3 {
+    color: var(--accent);
+    margin-bottom: 0.25rem;
+    font-size: 1rem;
+}
+
+.friend-info p {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin: 0.1rem 0;
 }
